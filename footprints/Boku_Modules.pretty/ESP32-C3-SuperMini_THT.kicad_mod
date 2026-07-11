@@ -1,0 +1,547 @@
+(footprint "ESP32-C3-SuperMini_THT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f26ac0ac-3bd0-42ba-ac00-c1fbf9192977")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "ESP32-C3-SuperMini_THT"
+		(at 0 13.716 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d89a7359-d7ee-43b7-b136-e0c68508d29f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5523b277-a691-40a3-97b2-7c94e814865c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d450baf1-2939-407d-a714-d8c7915c35e2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -8.89 -11.287)
+		(end 8.89 11.176)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "caab49c0-d247-4c7a-be6b-000c8751ce99")
+	)
+	(fp_rect
+		(start -8.89 -9.017)
+		(end -6.35 11.049)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "23eb1554-607e-4373-85e8-68c5efcc8b38")
+	)
+	(fp_rect
+		(start 6.35 -9.017)
+		(end 8.89 11.049)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "791afc66-d6eb-4627-9063-913684c0af74")
+	)
+	(fp_rect
+		(start -4.47 5.08)
+		(end 4.47 12.446)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "787aeb8b-62da-4c0d-8853-ccfdf8060dd5")
+	)
+	(fp_rect
+		(start -2.9972 -10.6172)
+		(end 2.9972 -8.7376)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "307b247c-298c-4464-b238-202fefebf548")
+	)
+	(fp_text user "REF**"
+		(at -8.89 -12.319 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d2a54a24-3e89-49f6-94cb-fcd842d39840")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "ESP32-C3"
+		(at 0 -1.016 315)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3bc937de-a644-495f-853a-ca6600052b51")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "SuperMini"
+		(at 0 1.27 315)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f6e1e46c-3212-4e7b-a859-2ba05c878604")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "0"
+		(at -5.842 -7.874 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "04044e7f-91a5-41e7-ac17-eeb69ff13422")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "1"
+		(at -5.842 -5.315857 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "c888211c-889d-4f31-b715-8a0cbe7a110b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "2"
+		(at -5.842 -2.757714 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "53f3de9d-83bc-4fc3-9a21-e317ac85b93e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "3"
+		(at -5.842 -0.199571 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "d0ed8b3a-5788-4d6f-bc98-cb7333e61801")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "4"
+		(at -5.842 2.358571 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "89978a39-d9bf-4b96-baf1-a9813adc0494")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "3V3"
+		(at -5.842 4.916714 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "da056de2-df34-48d6-9902-d418f5ff6059")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "GND"
+		(at -5.842 7.474857 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "eb1377f6-ac42-452e-b0b3-d76853ff7c4d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "5V"
+		(at -5.842 10.033 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "467aefa5-f1e2-48fb-a9e0-b64c5164f2ec")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "21"
+		(at 6.008 -7.946571 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "daee7c5f-a4ec-471b-b990-3a0ebaf57da6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "20"
+		(at 6.008 -5.388428 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "13879ac6-e1b8-4d45-9dac-f6ed34dab67d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "10"
+		(at 6.008 -2.830285 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "85a7d93c-22a6-4ca3-b6cd-987f13a30dea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "9"
+		(at 6.008 -0.272142 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "af9f2db8-be6d-4038-8230-d1535b4055f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "8"
+		(at 6.008 2.286 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "2da2ba8b-fe74-4464-bdf2-c74741f1fe4b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "7"
+		(at 6.008 4.844143 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "b287b352-a209-4466-b0d4-dba858c321f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "6"
+		(at 6.008 7.402286 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "347411f1-bf3b-4f28-b744-ec18a1cb0cc0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "5"
+		(at 6.008 9.960429 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "fca429c3-9ca5-4131-9840-62e29aedb68e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 9.271 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "32166181-6157-4742-a1e9-76de3e1b637c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at 7.62 9.906)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "d6530a69-6217-485e-b64d-48cf0279edac")
+	)
+	(pad "2" thru_hole oval
+		(at 7.62 7.366)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "a3235e4e-d972-43ed-86f3-ce3df584a1e4")
+	)
+	(pad "3" thru_hole oval
+		(at 7.62 4.826)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "f18851e1-7243-42a8-89ff-c9e8bd2e50bb")
+	)
+	(pad "4" thru_hole oval
+		(at 7.62 2.286)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "c0fd76c9-eb90-44c1-a509-606c07392e4a")
+	)
+	(pad "5" thru_hole oval
+		(at 7.62 -0.254)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "9e0479c0-0943-4bc5-a410-9ce3363f8304")
+	)
+	(pad "6" thru_hole oval
+		(at 7.62 -2.794)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "2b764f3d-a4cb-4a6a-8a6c-7e88a773d9aa")
+	)
+	(pad "7" thru_hole oval
+		(at 7.62 -5.334)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "031714bb-409d-4b64-9272-cc94e82044ae")
+	)
+	(pad "8" thru_hole oval
+		(at 7.62 -7.874)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ac2e600f-9f56-45da-9693-ef9636ca5a90")
+	)
+	(pad "9" thru_hole oval
+		(at -7.62 9.906)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "2bede543-fe3a-44ae-9450-d6865710d8f1")
+	)
+	(pad "10" thru_hole oval
+		(at -7.62 7.366)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "56f3b1b2-8bc9-426a-a866-333abcfa615a")
+	)
+	(pad "11" thru_hole oval
+		(at -7.62 4.826)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "e242ec61-8c52-48d7-9676-15f7e7a70ab6")
+	)
+	(pad "12" thru_hole oval
+		(at -7.62 2.286)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "6c7a621f-f9c4-424b-a640-7438141c470f")
+	)
+	(pad "13" thru_hole oval
+		(at -7.62 -0.254)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "180281dd-7cc3-4dd0-891f-599f33116e19")
+	)
+	(pad "14" thru_hole oval
+		(at -7.62 -2.794)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "6a6b339b-2555-4a6f-9f51-41e9a28ea709")
+	)
+	(pad "15" thru_hole oval
+		(at -7.62 -5.334)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "bfc0c57c-effc-4a35-b308-d76ea8928302")
+	)
+	(pad "16" thru_hole rect
+		(at -7.62 -7.874)
+		(size 2 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "84356e62-8b6e-4a90-b209-2ae97b4d6c02")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/ESP32-C3-SuperMini.step"
+		(offset
+			(xyz 0 0 4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x08_P2.54mm_Vertical.step"
+		(offset
+			(xyz 7.5 8 2.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 -0)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x08_P2.54mm_Vertical.step"
+		(offset
+			(xyz -7.5 8 2.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 -0)
+		)
+	)
+)

@@ -1,0 +1,32 @@
+# KiCad Temporary & Backup Files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups
+*.kicad_prl
+*.sch-bak
+*~
+_autosave-*
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+fp-info-cache
+~*.lck
+\#auto_saved_files\#
+
+# Exported files that can be regenerated
+*.net
+*.dsn
+*.ses
+*.xml
+*.csv
+
+# Folder for generated files (Gerber, drill, etc.)
+output/
+*production/
+
+# Archived Backups
+**/*-backups/*.zip
+rescue-backup/
