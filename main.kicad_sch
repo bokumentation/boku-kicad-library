@@ -568,6 +568,170 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+5V"
 			(power global)
 			(pin_numbers
@@ -827,7 +991,13 @@
 		(at 134.62 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2368afa1-73fd-44c3-ae45-0a0b0c39f317")
+		(uuid "0b506b9d-3dd3-40ee-9c47-4c69486a4dba")
+	)
+	(junction
+		(at 134.62 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "444cf514-917a-4cbd-82d3-eee019a25041")
 	)
 	(junction
 		(at 91.44 44.45)
@@ -889,6 +1059,36 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 71.12) (xy 153.67 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12903fd1-1ff5-416f-ab10-36774eaf1f58")
+	)
+	(wire
+		(pts
+			(xy 153.67 82.55) (xy 134.62 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d1ddfc0-2f58-4abf-b6a8-6a22cbc5dbed")
+	)
+	(wire
+		(pts
+			(xy 134.62 64.77) (xy 153.67 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37be5082-e71e-4943-a1b9-3fe120522094")
+	)
+	(wire
+		(pts
 			(xy 91.44 44.45) (xy 91.44 49.53)
 		)
 		(stroke
@@ -899,17 +1099,47 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 82.55) (xy 134.62 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fca55de-11f4-477e-9f73-65e06b78b144")
+	)
+	(wire
+		(pts
+			(xy 153.67 78.74) (xy 153.67 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b54c8b4-df01-4118-91db-95fad9b51a83")
+	)
+	(wire
+		(pts
+			(xy 134.62 78.74) (xy 134.62 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dacb963-b2cc-4279-933f-49c5d62dac12")
+	)
+	(wire
+		(pts
 			(xy 134.62 64.77) (xy 134.62 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5ae40882-880c-4047-b1ea-ee913a7bee9a")
+		(uuid "70ee3f23-3d85-4a8c-8346-dda3859e269b")
 	)
 	(wire
 		(pts
-			(xy 134.62 57.15) (xy 134.62 44.45)
+			(xy 134.62 53.34) (xy 134.62 44.45)
 		)
 		(stroke
 			(width 0)
@@ -929,16 +1159,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 76.2) (xy 134.62 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4aaf714-10ef-4481-80ef-05d1ddf1e431")
-	)
-	(wire
-		(pts
 			(xy 91.44 85.09) (xy 91.44 87.63)
 		)
 		(stroke
@@ -949,6 +1169,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 60.96) (xy 134.62 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1518375-abdf-4f0e-bc0d-d435634b3e7e")
+	)
+	(wire
+		(pts
 			(xy 134.62 44.45) (xy 91.44 44.45)
 		)
 		(stroke
@@ -956,6 +1186,88 @@
 			(type default)
 		)
 		(uuid "f568d9e8-bee0-4d4d-ab5d-499491fb924d")
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 134.62 73.66 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ca9b953-1799-4c09-b136-2118a861e8a8")
+		(property "Reference" "SW1"
+			(at 138.43 72.3899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 138.43 74.9299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43SMTR"
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 134.62 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c2d584c7-7e9e-4686-805b-6167702239a6")
+		)
+		(pin "2"
+			(uuid "23779870-ac4f-4af3-b5fe-ed8bcb3fba16")
+		)
+		(instances
+			(project "main"
+				(path "/312ac3fe-5c21-434c-b49b-1d64df795c9d"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1030,88 +1342,6 @@
 			(project "main"
 				(path "/312ac3fe-5c21-434c-b49b-1d64df795c9d"
 					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 134.62 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "40bd12fe-dddd-48fe-be8c-d6267bd180db")
-		(property "Reference" "R2"
-			(at 137.16 71.1199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R_US"
-			(at 137.16 73.6599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 135.636 72.644 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 134.62 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9e140987-b1ac-436a-96ab-caa4ba429c0a")
-		)
-		(pin "2"
-			(uuid "59ebe691-bcd4-4cad-9953-20d0026f810a")
-		)
-		(instances
-			(project "main"
-				(path "/312ac3fe-5c21-434c-b49b-1d64df795c9d"
-					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -1197,7 +1427,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 134.62 60.96 0)
+		(at 153.67 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1206,9 +1436,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a46f52e8-628f-437f-a2d8-abb8c895b295")
-		(property "Reference" "R1"
-			(at 137.16 59.6899 0)
+		(uuid "86f6ed11-6641-4736-acf7-30737c6e924d")
+		(property "Reference" "R2"
+			(at 156.21 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1218,8 +1448,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
-			(at 137.16 62.2299 0)
+		(property "Value" "100K"
+			(at 156.21 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1230,7 +1460,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 135.636 61.214 90)
+			(at 154.686 75.184 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1241,7 +1471,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 60.96 0)
+			(at 153.67 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1252,7 +1482,89 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 134.62 60.96 0)
+			(at 153.67 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20a127b7-6028-4321-b7dd-d8e4d8e2c239")
+		)
+		(pin "2"
+			(uuid "736e8185-d617-4b90-b5a9-0a095ca397fd")
+		)
+		(instances
+			(project "main"
+				(path "/312ac3fe-5c21-434c-b49b-1d64df795c9d"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 134.62 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a46f52e8-628f-437f-a2d8-abb8c895b295")
+		(property "Reference" "R1"
+			(at 137.16 55.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100K"
+			(at 137.16 58.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 135.636 57.404 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 134.62 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
