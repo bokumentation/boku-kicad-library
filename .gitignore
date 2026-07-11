@@ -30,3 +30,6 @@ output/
 # Archived Backups
 **/*-backups/*.zip
 rescue-backup/
+blender/
+backup/
+3dmodels/archive
