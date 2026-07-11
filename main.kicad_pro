@@ -609,7 +609,7 @@
       "specctra_dsn": "",
       "step": "",
       "svg": "",
-      "vrml": "3dmodels/boku-kicad-library.wrl"
+      "vrml": "blender/boku-kicad-library.wrl"
     },
     "page_layout_descr_file": ""
   },
@@ -746,10 +746,6 @@
     [
       "312ac3fe-5c21-434c-b49b-1d64df795c9d",
       "main"
-    ],
-    [
-      "3ddf986c-8edc-421c-8b99-8925f1cf3aa3",
-      "test"
     ]
   ],
   "text_variables": {},

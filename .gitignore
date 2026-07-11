@@ -32,4 +32,5 @@ output/
 rescue-backup/
 blender/
 backup/
-3dmodels/archive
+3dmodels/archive/
+3dmodels/blender/
