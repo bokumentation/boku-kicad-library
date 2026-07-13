@@ -7,7 +7,7 @@ KiCad library for electronic modules commonly sold in local marketplaces.
 ### Development Boards (DevKit / MCU Boards)
 - [ ] ESP32-DevKitC-1
 - [x] ESP32-C3-SuperMini
-- [ ] ESP32-S3-DevKitC-1
+- [x] ESP32-S3-DevKitC-1
 - [ ] ESP32-WROOM-32
 - [ ] ESP32-CAM
 - [ ] Raspberry Pi Pico RP2040
@@ -32,7 +32,7 @@ KiCad library for electronic modules commonly sold in local marketplaces.
 - [ ] RC522 (RFID/NFC)
 
 ### Actuators & Drivers
-- [ ] DRV8833 (Motor Driver)
+- [x] DRV8833 (Motor Driver)
 
 ### Power Management
 - [ ] MP1584 (Buck Converter)
@@ -69,4 +69,4 @@ KiCad library for electronic modules commonly sold in local marketplaces.
 
 - **Total**: XX components
 - **Completed**: X components (XX%)
-- **Last Update**: 2026-07-11
+- **Last Update**: 2026-07-13
