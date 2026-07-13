@@ -10,6 +10,7 @@
 *~
 _autosave-*
 *.tmp
+*.FCBak
 *-save.pro
 *-save.kicad_pcb
 fp-info-cache
